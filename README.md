@@ -4,7 +4,7 @@ Design a boat, a ship or a submarine, launch her, and see what she does.
 
 **Play: https://jeprahsbot.github.io/slipway/** (best on a computer)
 
-Start from one of twelve boats, or draw your own hull section by section. Add an engine, masts, deckhouses, funnels and paint, then press Launch her. How she floats, heels, sails, dives or falls over is worked out from the shape you drew, and so is the way the waves throw her about. An early build.
+Start from one of twelve boats, or draw your own hull section by section. Add an engine, masts, deckhouses, funnels and paint, then press Launch her. How she floats, heels, sails, dives or falls over is worked out from the shape you drew, and so is the way the waves throw her about. For big seas, choose Atlantic storm from the weather list, or set the swell yourself, up to 14 metres. An early build.
 
 | Key | What it does |
 | --- | --- |
