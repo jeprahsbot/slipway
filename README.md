@@ -1,11 +1,22 @@
 # Slipway
 
-Design a sailing boat, launch her, and see what she does.
+Design a boat, a ship or a submarine, launch her, and see what she does.
 
 **Play: https://jeprahsbot.github.io/slipway/** (best on a computer)
 
-Drag the dots to shape the hull, set the keel, rudder and rig, then press Launch her. How she floats, heels, sails, or falls over is worked out from the shape you drew. An early build.
+Start from one of ten boats, or draw your own hull section by section. Add an engine, masts, deckhouses, funnels and paint, then press Launch her. How she floats, heels, sails, dives or falls over is worked out from the shape you drew. An early build.
 
-Steer with the left and right arrow keys, trim with up and down. T lets the crew trim, C changes the view, R starts again, W goes back to the workshop.
+| Key | What it does |
+| --- | --- |
+| ← → | Steer |
+| ↑ ↓ | Let the sails out, pull them in |
+| W S | Engine faster, slower |
+| Q E | Submarines: dive, rise |
+| T | Let the crew trim the sails |
+| C | Change the view |
+| R | Start again |
+| Esc | Back to the workshop |
 
-Built with [Three.js](https://threejs.org) (MIT licence). Hull drag follows the published Delft series formulas; sail forces follow the Offshore Racing Congress's published VPP documentation. A game, not a design tool: do not build a real boat from it.
+The first build, with its plainer look, is kept under the tag `first-look`.
+
+Built with [Three.js](https://threejs.org) (MIT licence). Hull drag follows the published Delft series formulas; sail forces follow the Offshore Racing Congress's published VPP documentation; ships and submarines use rougher estimates. A game, not a design tool: do not build a real boat from it.
